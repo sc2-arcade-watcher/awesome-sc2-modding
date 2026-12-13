@@ -28,6 +28,10 @@ If a link is broken, a status is out of date or a description is inaccurate, ope
 
 Entries are removed when the link is dead and no canonical replacement exists. They are relabelled when the author declares the project archived or unmaintained.
 
+## Watchlist
+
+The [Watchlist](WATCHLIST.md) tracks in-scope resources blocked by one issue their author can fix, such as no release, no license file, or a licensing question the author documents publicly. To move an entry to the main list, open an issue or pull request with evidence that the blocker is fixed (a release link, a license file). Entries are removed when the project disappears or is archived. The Watchlist is not rechecked on a schedule.
+
 ## Style
 
 - Format: `- [Name](url) - Description. Platform limits. License or "Source not published". **Label.**` Omit parts that don't apply.

@@ -103,7 +103,7 @@ Links and labels last checked: 2026-12-13.
 
 ## Contributing
 
-Suggestions and corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Suggestions and corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Resources close to qualifying are tracked in the [Watchlist](WATCHLIST.md).
 
 ## License
 
