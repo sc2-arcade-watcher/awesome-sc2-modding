@@ -96,6 +96,7 @@ Links and labels last checked: 2026-12-13. Live game build at last check: 5.0.17
 - [Blizzard End User License Agreement](https://www.blizzard.com/en-us/legal/fba4d00f-c7e4-4883-b8b9-1b4500a402ea/blizzard-end-user-license-agreement) - Governs use of the game editors; see the Game Editors section. Last revised 2024-03-21.
 - [Custom Game Acceptable Use Policy](https://www.blizzard.com/en-us/legal/bd8d986a-7084-45bb-b19e-112adf878b84/custom-game-acceptable-use-policy) - Blizzard's rules for published custom games. Last updated 2020-01-21.
 - [SC2Arcade](https://sc2arcade.com/) - Browser for published Arcade maps and open lobbies, useful for checking how a published map is listed. Operated by the list maintainers.
+- [SCNexus](https://scnexus.net/en) - Desktop manager and Workshop for distributing, installing and updating custom campaigns, maps and mods, with packaging documentation for creators. Workshop downloads require sign-in; publishing requires creator approval. Windows 10/11 x64; the English site is partly translated. Desktop app BSD-3-Clause. By the list maintainers.
 - [StarCraft II Editor Map Publishing](https://us.forums.blizzard.com/en/sc2/t/starcraft-ii-editor-map-publishing-update-feb-24-2026/30688) - Official Blizzard forum post on Editor map publishing; publishing was re-enabled on 2026-02-24.
 
 ## Communities and help
