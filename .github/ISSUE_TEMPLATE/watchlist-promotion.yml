@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Watchlist entries move to the main list once their blocker is fixed. See [WATCHLIST.md](https://github.com/sc2-arcade-watcher/awesome-sc2-modding/blob/main/WATCHLIST.md).
+        A Watchlist entry is reviewed against the full inclusion criteria once its blocker is fixed. See [WATCHLIST.md](https://github.com/sc2-arcade-watcher/awesome-sc2-modding/blob/main/WATCHLIST.md).
   - type: input
     id: entry
     attributes:

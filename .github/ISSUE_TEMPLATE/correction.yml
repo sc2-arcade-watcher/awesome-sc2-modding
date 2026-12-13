@@ -19,7 +19,7 @@ body:
         - Outdated status or label
         - Inaccurate description
         - Wrong license or attribution
-        - Should be removed
+        - Should be removed (dead link or no longer meets the criteria)
     validations:
       required: true
   - type: textarea

@@ -48,7 +48,7 @@ body:
     id: status
     attributes:
       label: Current status and source
-      description: For example active, work in progress, unmaintained, archived, or specific to a game build or region. Link a dated source (release notes, last commit, a maintainer statement).
+      description: For example active, work in progress, unmaintained, archived, community-maintained, or specific to a game build or region. Link a dated source (release notes, last commit, a maintainer statement); a README statement is fine if quoted.
     validations:
       required: true
   - type: input
