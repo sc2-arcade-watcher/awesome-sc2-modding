@@ -1,0 +1,26 @@
+# Claude Code local state
+.claude/settings.local.json
+.claude/plans/
+.claude/todos/
+CLAUDE.local.md
+
+# Shared machine context and generated native local configuration
+.agents/local.json
+.agents/local.md
+.codex/config.toml
+*.pre-agents.bak
+*.pre-agents.bak.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# tmp
+tmp/
+scratchpad/
