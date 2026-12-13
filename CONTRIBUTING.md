@@ -36,7 +36,7 @@ The [Watchlist](WATCHLIST.md) tracks in-scope resources blocked by one issue the
 
 ## Maintenance
 
-After each StarCraft II patch, and otherwise when convenient, a maintainer runs the link check manually, rechecks entries that name a game build and every status label, and updates the dates in the README. The README's dates cover the main list only.
+After each StarCraft II patch, and otherwise when convenient, a maintainer runs the link check manually, rechecks entries that name a game build and every status label, and updates the dates in the README. Each check is recorded in the [verification log](https://github.com/sc2-arcade-watcher/awesome-sc2-modding/issues/1). The README's dates cover the main list only.
 
 ## Style
 
