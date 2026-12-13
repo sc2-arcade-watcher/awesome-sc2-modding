@@ -70,6 +70,7 @@ Links and labels last checked: 2026-12-13.
 
 - [CascLib](https://github.com/ladislav-zezula/CascLib) - Open-source C++ library for reading CASC storage, the format of installed Blizzard game data. MIT.
 - [StormLib](https://github.com/ladislav-zezula/StormLib) - Open-source library for working with Blizzard MPQ archives, the container format of `.SC2Map` and `.SC2Mod` files. MIT.
+- [WhiteoutLib](https://github.com/FernandoS27/WhiteoutLib) - Library for building tools that work with Blizzard model, texture and storage formats, including M3 and DDS read/write and StarCraft II CASC reading. C++20 internals with C++11-compatible headers; Rust crate on crates.io (0.3.0). Its README says it is in beta. By FernandoS27. BSD-3-Clause, plus an AI-derived works notice.
 
 ## Art, models, audio, and cinematics
 
@@ -77,6 +78,7 @@ Links and labels last checked: 2026-12-13.
 - [M3Studio](https://github.com/Solstice245/m3studio) - Blender add-on for importing and exporting `.m3` models and `.m3a` animations. Its add-on metadata requires Blender 3.0 or newer; no tagged releases. By John Wharton (Solstice245). GPL-2.0. **WIP** per the repository description.
 - [SC2 Asset Catalog](https://github.com/TeamAntioch/sc2-asset-catalog) - Searchable catalogs of doodads, music and cinematic sets, including a "Doodad Finder" that takes plain-language queries. Node.js 22.18 or newer. Code MIT, catalog data CC BY 4.0.
 - [StarMods.space gallery](https://starmods.space/gallery) - Community site with model screenshots and unit stats, top-down map screenshots, and a [glossary](https://starmods.space/glossary) of units and upgrades for selected mods. Operated by Vise; stated continuation of the retired Asset Explorer. Not affiliated with Blizzard.
+- [WhiteoutFlakes](https://github.com/FernandoS27/WhiteoutFlakes) - Desktop viewer and model editor for Blizzard game assets, including StarCraft II `.m3`/`.m3a` models and `.dds` textures. It reads models from installed games, converts between `.m3` and Warcraft III `.mdx`, and can commit a model with its dependencies into a StarCraft II map or mod. Releases for Windows, Linux and macOS (3.2.3, December 2026). By FernandoS27. BSD-3-Clause, plus an AI-derived works notice.
 
 ## Examples, templates, and reusable projects
 
