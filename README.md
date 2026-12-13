@@ -52,11 +52,16 @@ Links and labels last checked: 2026-12-13.
 ## Galaxy scripting and editor tooling
 
 - [Modkit — StarCraft II Modding](https://marketplace.visualstudio.com/items?itemName=talv.sc2galaxy) - VS Code extension for GameData XML, Galaxy script, SC2Layout UI and localization, with model, texture, map and archive viewers. Version 2.1.0 as of December 2026. Source not published; [issue tracker](https://github.com/sc2-arcade-watcher/sc2-modkit). By the list maintainers. **Alpha.**
-- [sc2-galaxy-toolkit](https://github.com/sc2-arcade-watcher/sc2-galaxy-toolkit) - Monorepo of language servers for Galaxy script and SC2Layout XML, plus a VS Code extension. No root license; the VS Code extension package is MIT. By the list maintainers. **WIP.**
+- [sc2-galaxy-toolkit](https://github.com/sc2-arcade-watcher/sc2-galaxy-toolkit) - Monorepo of language servers for Galaxy script and SC2Layout XML, plus a VS Code extension. Public source history of the earlier sc2galaxy extension that Modkit replaced on the Marketplace; not confirmed to match Modkit's current code. No root license; the VS Code extension package is MIT. By the list maintainers. **WIP.**
 
 ## Game data, UI, layouts, and localization
 
-_No entries yet. See [Contributing](#contributing)._
+- [Galaxy Observer UI](https://github.com/Ahli/Galaxy-Observer-UI) - Toolset for building observer interface files for StarCraft II and Heroes of the Storm. [Documentation](https://ahli.github.io/Galaxy-Observer-UI/#/). Windows; Java 21 or newer. MIT.
+- [Localization Editor SC2 KSP](https://github.com/VoVanRusLvSC2/Localization-Editor-SC2-KSP) - Editor for map and mod `GameStrings.txt` files: compares language columns and translates missing text, optionally through external translation services. Windows. MIT.
+- [SC2 Galaxy, UI and Data reference](https://mapster.talv.space/) - Browsable reference for Galaxy natives, SC2Layout frame types and classes, and catalog data. The data section credits [chansey97's documentation](https://github.com/chansey97/sc2-gamedata-documentation), whose source is organized under game build 2.0.6.25180, so newer fields may be missing. By the list maintainers.
+- [SC2GameData](https://github.com/SC2Mapster/SC2GameData) - Snapshot of game data, UI and Galaxy files extracted from the game, useful for looking up default catalog and layout definitions. Its README says it no longer receives active updates. No license file. **Unmaintained.**
+- [SC2UserDataConverter](https://github.com/Cristall/SC2UserDataConverter) - Python script that converts User Data tables between XML and CSV. Unlicense.
+- [StarCraft II Data Helper](https://github.com/VoVanRusLvSC2/StarCraft-II-Data-Helper) - Desktop tool for analyzing, cleaning and optimizing catalog data in maps, mods and XML; its main workflow converts placed decor and units to Galaxy and back. Latest release is a beta (4.0.0-beta.4, December 2026). Windows. Apache-2.0; some bundled components have separate terms.
 
 ## Map, mod, archive, and asset tools
 
@@ -67,10 +72,14 @@ _No entries yet. See [Contributing](#contributing)._
 
 - [m3addon](https://github.com/SC2Mapster/m3addon) - Predecessor of M3Studio. Its README says it does not work with Blender versions newer than 3.6. GPL-2.0. **Archived / historical.**
 - [M3Studio](https://github.com/Solstice245/m3studio) - Blender add-on for importing and exporting `.m3` models and `.m3a` animations. Its add-on metadata requires Blender 3.0 or newer; no tagged releases. By John Wharton (Solstice245). GPL-2.0. **WIP** per the repository description.
+- [SC2 Asset Catalog](https://github.com/TeamAntioch/sc2-asset-catalog) - Searchable catalogs of doodads, music and cinematic sets, including a "Doodad Finder" that takes plain-language queries. Node.js 22.18 or newer. Code MIT, catalog data CC BY 4.0.
+- [StarMods.space gallery](https://starmods.space/gallery) - Community site with model screenshots and unit stats, top-down map screenshots, and a [glossary](https://starmods.space/glossary) of units and upgrades for selected mods. Operated by Vise; stated continuation of the retired Asset Explorer. Not affiliated with Blizzard.
 
 ## Examples, templates, and reusable projects
 
-_No entries yet. See [Contributing](#contributing)._
+- [SC Evo Complete](https://github.com/TeamKoprulu/SCEvoComplete) - Open-source mod that adds Brood War units to StarCraft II; successor of SC2plusSCBW. Launcher releases are Windows executables. MIT for the project's own files.
+- [SC2 Mapping Reference](https://github.com/TeamAntioch/sc2-mapping-reference) - Gallery of terrain scenes and doodads with 165 downloadable sample maps, most from the Weekly Terraining Exercises. [Live site](https://sc2-mapping-reference.vercel.app/). MIT covers the code only; sample maps belong to their individual authors.
+- [Undead Assault 3](https://github.com/DrSuperGood/SC2-UA3) - Source of a complete custom map and its assets mod, published for others to continue. Its README says maintenance has been largely discontinued. GPL-2.0. **Unmaintained.**
 
 ## Documentation and technical references
 
