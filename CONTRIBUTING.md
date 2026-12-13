@@ -6,7 +6,7 @@ Suggestions, additions and corrections are welcome. Open an issue or a pull requ
 
 An entry should:
 
-- Help people make StarCraft II maps, mods, Arcade games or related tooling. SC2 AI bot development belongs in [Awesome SC2 AI](https://github.com/aiarena/awesome-sc2-ai). Competitive-play resources are out of scope unless they directly help creators.
+- Help people make StarCraft II maps, mods, Arcade games or related tooling. SC2 AI bot development is covered by the [AI Arena](https://github.com/aiarena) organization. Competitive-play resources are out of scope unless they directly help creators.
 - Be publicly available at a stable, canonical URL: the project's own page or repository, not a mirror or a reupload, unless the original is gone. Closed-source tools are accepted if they are distributed through the author's own channel and the entry says the source is not published. Private or unreleased projects are not listed.
 - Be useful today, or be clearly labelled as unmaintained, archived or historical.
 - Meet the same bar regardless of who maintains it, including projects by the list maintainers.

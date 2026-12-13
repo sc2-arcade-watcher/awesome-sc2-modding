@@ -28,8 +28,8 @@ In scope: resources that help creators build, debug, publish or maintain StarCra
 
 Out of scope:
 
-- SC2 AI bot development. See [Awesome SC2 AI](https://github.com/aiarena/awesome-sc2-ai).
-- Competitive play, unless a resource directly helps map or mod creators.
+- SC2 AI bot development. See the [AI Arena](https://github.com/aiarena) organization.
+- Competitive play, unless a resource directly helps map or mod creators. For ranked ladder statistics, see the [SC2 Pulse](https://github.com/sc2-pulse) organization.
 
 ## Status labels
 
