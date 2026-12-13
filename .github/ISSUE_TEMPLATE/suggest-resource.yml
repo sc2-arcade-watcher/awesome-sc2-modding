@@ -1,0 +1,91 @@
+# Issue form syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+name: Suggest a resource
+description: Propose a resource for the main list or the Watchlist.
+title: "[Suggest]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read [CONTRIBUTING.md](https://github.com/sc2-arcade-watcher/awesome-sc2-modding/blob/main/CONTRIBUTING.md) first. Entries are held to the same criteria regardless of who maintains them.
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+      description: The project's own page or repository, not a mirror or reupload.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Getting started
+        - Galaxy scripting and editor tooling
+        - Game data, UI, layouts, and localization
+        - Map, mod, archive, and asset tools
+        - Art, models, audio, and cinematics
+        - Examples, templates, and reusable projects
+        - Documentation and technical references
+        - Publishing and testing
+        - Communities and help
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: One factual sentence on what it is and why a creator would use it. No marketing language.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Current status and source
+      description: For example active, work in progress, unmaintained, archived, or specific to a game build or region. Link a dated source (release notes, last commit, a maintainer statement).
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License and attribution
+      description: The license (and where it is stated) and who made it. Write "none found" if there is no license.
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Main list or Watchlist?
+      description: The Watchlist is for in-scope resources blocked by one issue their author can fix.
+      options:
+        - Main list
+        - Watchlist
+    validations:
+      required: true
+  - type: input
+    id: blocker
+    attributes:
+      label: Watchlist blocker (if any)
+      description: For example "no release", "no license file", or a licensing question the author documents publicly.
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: Do you maintain or operate this resource? Write "no" if not.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: It helps people make StarCraft II maps, mods, Arcade games or related tools (not AI bots or competitive play).
+          required: true
+        - label: I understand that listing a resource does not grant permission to use its code, content or assets.
+          required: true

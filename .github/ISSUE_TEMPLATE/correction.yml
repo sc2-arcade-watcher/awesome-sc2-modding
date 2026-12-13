@@ -1,0 +1,37 @@
+# Issue form syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+name: Correction or removal
+description: Report a broken link, an outdated status, or an inaccurate entry.
+title: "[Correction]: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The entry's name as it appears in the list.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem
+      options:
+        - Broken link
+        - Outdated status or label
+        - Inaccurate description
+        - Wrong license or attribution
+        - Should be removed
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correct information
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link supporting the correction (release notes, repository notice, maintainer statement).
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+# Link check for the list files.
+# lychee-action inputs: https://github.com/lycheeverse/lychee-action/blob/master/action.yml
+# Workflow syntax: https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions
+name: Links
+
+on:
+  pull_request:
+    paths:
+      - README.md
+      - CONTRIBUTING.md
+      - WATCHLIST.md
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress README.md CONTRIBUTING.md WATCHLIST.md
+          fail: true

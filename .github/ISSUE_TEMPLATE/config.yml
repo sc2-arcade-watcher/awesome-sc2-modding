@@ -1,0 +1,9 @@
+# Template chooser: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+blank_issues_enabled: false
+contact_links:
+  - name: Contributing guidelines
+    url: https://github.com/sc2-arcade-watcher/awesome-sc2-modding/blob/main/CONTRIBUTING.md
+    about: Inclusion criteria and what a suggestion needs.
+  - name: SC2 Mapster Discord
+    url: https://discord.com/servers/sc2-mapster-271701880885870594
+    about: For help with making maps and mods, rather than changes to this list.

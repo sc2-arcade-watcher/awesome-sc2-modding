@@ -1,0 +1,22 @@
+# Issue form syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+name: Watchlist promotion
+description: Show that a Watchlist entry's blocker is fixed.
+title: "[Watchlist]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Watchlist entries move to the main list once their blocker is fixed. See [WATCHLIST.md](https://github.com/sc2-arcade-watcher/awesome-sc2-modding/blob/main/WATCHLIST.md).
+  - type: input
+    id: entry
+    attributes:
+      label: Watchlist entry
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence the blocker is fixed
+      description: For example a release link or the URL of the added license file.
+    validations:
+      required: true
