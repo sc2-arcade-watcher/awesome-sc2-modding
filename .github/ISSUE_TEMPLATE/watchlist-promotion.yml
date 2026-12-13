@@ -2,6 +2,7 @@
 name: Watchlist promotion
 description: Show that a Watchlist entry's blocker is fixed.
 title: "[Watchlist]: "
+labels: ["watchlist"]
 body:
   - type: markdown
     attributes:

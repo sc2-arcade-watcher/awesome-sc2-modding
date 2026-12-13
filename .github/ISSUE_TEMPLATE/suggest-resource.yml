@@ -2,6 +2,7 @@
 name: Suggest a resource
 description: Propose a resource for the main list or the Watchlist.
 title: "[Suggest]: "
+labels: ["suggestion"]
 body:
   - type: markdown
     attributes:
