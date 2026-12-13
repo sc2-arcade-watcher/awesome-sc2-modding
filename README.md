@@ -2,7 +2,7 @@
 
 A curated list of resources for making StarCraft II maps, mods, Arcade games and related tools.
 
-This is a community directory hosted under the [sc2-arcade-watcher](https://github.com/sc2-arcade-watcher) organization. It is not an official Blizzard Entertainment resource and is not affiliated with or endorsed by Blizzard. A few entries are maintained by the same people who maintain this list; they are marked "By the list maintainers" and held to the same criteria as every other entry. The list maintainers have also contributed to SC2Mapster projects listed here, including the editor guides and m3addon.
+This is a community directory hosted under the [sc2-arcade-watcher](https://github.com/sc2-arcade-watcher) organization. It is not an official Blizzard Entertainment resource and is not affiliated with or endorsed by Blizzard. A few entries are maintained by the same people who maintain this list; they are marked "By the list maintainers" and held to the same criteria as every other entry. The list maintainers have also contributed to SC2Mapster projects listed here, including the editor guides, m3addon and SC2GameData.
 
 Listing a resource is not an endorsement and does not grant permission to use its code, content or assets. Check each resource's license and terms, and Blizzard's own terms for anything derived from game assets.
 
@@ -82,7 +82,7 @@ Links and labels last checked: 2026-12-13. Live game build at last check: 5.0.17
 
 ## Examples, templates, and reusable projects
 
-- [SC Evo Complete](https://github.com/TeamKoprulu/SCEvoComplete) - Mod that adds Brood War units to StarCraft II; successor of SC2plusSCBW. Launcher releases are Windows executables. MIT for the project's own files.
+- [SC Evo Complete](https://github.com/TeamKoprulu/SCEvoComplete) - Mod that adds Brood War units to StarCraft II; successor of SC2plusSCBW. Launcher releases are Windows executables. MIT for the project's own files. By the list maintainers.
 - [SC2 Mapping Reference](https://github.com/TeamAntioch/sc2-mapping-reference) - Gallery of terrain scenes and doodads with downloadable sample maps, most from the Weekly Terraining Exercises. [Live site](https://sc2-mapping-reference.vercel.app/). MIT covers the code only; sample maps belong to their individual authors.
 - [Undead Assault 3](https://github.com/DrSuperGood/SC2-UA3) - Source of a complete custom map and its assets mod, published for others to continue. Its README says maintenance has been largely discontinued. GPL-2.0. **Unmaintained.**
 
