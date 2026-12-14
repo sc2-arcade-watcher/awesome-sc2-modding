@@ -93,6 +93,7 @@ Links and labels last checked: 2026-12-13. Live game build at last check: 5.0.17
 
 ## Publishing and testing
 
+- [Arcade Watcher](https://discord.com/discovery/applications/672155669633171488) - Discord app that posts a message when a lobby opens for an Arcade map you follow, in a server channel or by direct message. Operated by Vise as part of StarMods.space on a best-effort basis; it continues the retired sc2arcade.com bot of the same name. See its [terms](https://starmods.space/terms.html). Discord only. Source not published.
 - [Blizzard End User License Agreement](https://www.blizzard.com/en-us/legal/fba4d00f-c7e4-4883-b8b9-1b4500a402ea/blizzard-end-user-license-agreement) - Governs use of the game editors; see the Game Editors section. Last revised 2024-03-21.
 - [Custom Game Acceptable Use Policy](https://www.blizzard.com/en-us/legal/bd8d986a-7084-45bb-b19e-112adf878b84/custom-game-acceptable-use-policy) - Blizzard's rules for published custom games. Last updated 2020-01-21.
 - [SC2Arcade](https://sc2arcade.com/) - Browser for published Arcade maps and open lobbies, useful for checking how a published map is listed. Operated by the list maintainers.
