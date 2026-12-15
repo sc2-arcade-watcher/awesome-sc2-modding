@@ -69,6 +69,7 @@ Links and labels last checked: 2026-12-13. Live game build at last check: 5.0.17
 
 - [CascLib](https://github.com/ladislav-zezula/CascLib) - C++ library for reading CASC storage, the format of installed Blizzard game data. MIT.
 - [s2repdump](https://github.com/sc2-arcade-watcher/sc2-repdump) - Python command-line tool and library that prints JSON from custom-game replays: the map and dependency versions the game loaded, game attributes, chat, and player banks rebuilt as `SC2Bank` XML. Python 3.14. MIT. By the list maintainers. Its README describes it as a slow reference implementation for prototyping, not recommended for production use on large replay sets.
+- [Sc2Depot.NET](https://github.com/ipax77/Sc2Depot.NET) - Offline library and command-line tool for reading Battle.net depot files and exporting game summaries (`.s2gs`), map headers (`.s2mh`), map information (`.s2mi`) and matchmaker headers (`.s2qh`) to JSON. .NET 10. MIT.
 - [StormLib](https://github.com/ladislav-zezula/StormLib) - Library for working with Blizzard MPQ archives, the container format of `.SC2Map` and `.SC2Mod` files. MIT.
 - [WhiteoutLib](https://github.com/FernandoS27/WhiteoutLib) - Library for building tools that handle Blizzard model, texture and storage formats, including M3 and DDS read/write and StarCraft II CASC reading. C++, with a Rust crate. Its README says it is in beta. BSD-3-Clause, plus an AI-derived works notice.
 
